@@ -1,0 +1,7 @@
+Card ID: CARD-03
+Title: Live Tracking and Trip Information
+User Stories: US-05, US-09
+Assigned to: Mahamudul Hasan Shovon
+Branch: feature/tracking
+Description: Students can track their assigned bus location in real time and view important trip information, including bus details, route information, pickup points, and estimated arrival time.
+Definition of Done: UI-05 and UI-09 designed, test cases TC-05 and TC-09 specified.
