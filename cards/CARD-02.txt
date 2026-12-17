@@ -1,0 +1,8 @@
+Project: AIUB Bus Management System
+Member:	 Nafaz Mohammad Rahi
+Card ID: CARD-02
+Branch:	 feature/booking
+User Stories:	US-03, US-04
+Module:	 Bus Pass & Seat Booking
+Priority:  High
+Status:	   In Progress
