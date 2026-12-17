@@ -5,4 +5,4 @@ Assigned to: Arafat Islam
 Branch: feature/login
 Description: Student can register with university information and wait for administrator approval. Student, parent and administrator can log in with valid credentials and are routed to the correct dashboard.
 Definition of Done: UI-01 designed, test cases TC-01 and TC-02 specified.
-Status: In Progress
+Status: Done
