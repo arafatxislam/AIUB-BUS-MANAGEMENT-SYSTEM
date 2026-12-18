@@ -1,0 +1,8 @@
+Card ID: CARD-05
+Title: Admin panel
+User Stories: US-11 to US-15
+Assigned to: Md Mahmud Hasan
+Branch: feature/admin
+Description: Administrator can log in securely, approve or deactivate accounts, manage buses, routes and schedules, verify payments, send notifications and manage complaints.
+Definition of Done: UI-06 designed, test cases TC-08 to TC-10 specified.
+Status: Done
