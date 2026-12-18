@@ -5,4 +5,4 @@ Assigned to: Md Rashidul Islam Khan
 Branch: feature/notification
 Description: This card covers the notification, feedback, and SOS features of the AIUB Bus Management System.
 Definition of Done: The requirements for notification, feedback, and SOS are documented and verified according to the assigned user stories.
-Status: In Progress
+Status: Done
